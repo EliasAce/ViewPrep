@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ViewPrep Navigation Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app" aria-labelledby="screen-title">
+      <p class="eyebrow">ViewPrep</p>
+      <nav class="progress" aria-label="App screens">
+        <span class="progress-step" data-step="0">Sign in</span>
+        <span class="progress-step" data-step="1">Dashboard</span>
+        <span class="progress-step" data-step="2">Practice</span>
+        <span class="progress-step" data-step="3">Feedback</span>
+      </nav>
+
+      <section class="screen" aria-live="polite">
+        <p class="screen-count" id="screen-count"></p>
+        <h1 id="screen-title"></h1>
+        <p id="screen-description"></p>
+      </section>
+
+      <div class="controls">
+        <button class="button button-secondary" id="back-button" type="button">Back</button>
+        <button class="button button-primary" id="next-button" type="button">Next</button>
+      </div>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

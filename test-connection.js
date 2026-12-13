@@ -44,6 +44,6 @@ async function main() {
 }
 
 main().catch((error) => {
-  console.error('Demo failed:', error.message);
+  console.error('Demo failed:', error);
   process.exitCode = 1;
 });
