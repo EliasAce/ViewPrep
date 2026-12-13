@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ViewPrep — Practice</title>
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="page-header">
+        <p class="eyebrow">ViewPrep</p>
+        <nav class="progress" aria-label="App pages">
+          <a class="progress-step complete" href="../index.html">Sign in</a>
+          <a class="progress-step complete" href="dashboard.html">Dashboard</a>
+          <a class="progress-step active" href="practice.html" aria-current="page">Practice</a>
+          <a class="progress-step" href="feedback.html">Feedback</a>
+        </nav>
+      </header>
+
+      <section class="screen" aria-labelledby="screen-title">
+        <p class="screen-count">Page 3 of 4</p>
+        <h1 id="screen-title">Practice session</h1>
+        <p class="page-description">Answer the question below clearly and use the STAR structure.</p>
+
+        <article class="question-card">
+          <p class="question-label">Behavioral question</p>
+          <h2>Tell me about a time you overcame a difficult challenge.</h2>
+        </article>
+
+        <textarea id="answer" aria-label="Practice answer" placeholder="Write or rehearse your answer here..."></textarea>
+
+        <div class="controls">
+          <a class="button button-secondary" href="dashboard.html">Back</a>
+          <button class="button button-primary" id="finish-session" type="button">Finish session</button>
+        </div>
+      </section>
+    </main>
+    <script src="../scripts/practice.js"></script>
+  </body>
+</html>

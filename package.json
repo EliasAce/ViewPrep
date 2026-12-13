@@ -4,7 +4,8 @@
   "description": "AI-powered interview preparation platform for practicing interviews and improving through feedback.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "python3 -m http.server 4173",
+    "check": "node --check scripts/app.js && node --check scripts/dashboard.js && node --check scripts/practice.js && node --check scripts/feedback.js"
   },
   "repository": {
     "type": "git",

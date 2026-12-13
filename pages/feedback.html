@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ViewPrep — Feedback</title>
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="page-header">
+        <p class="eyebrow">ViewPrep</p>
+        <nav class="progress" aria-label="App pages">
+          <a class="progress-step complete" href="../index.html">Sign in</a>
+          <a class="progress-step complete" href="dashboard.html">Dashboard</a>
+          <a class="progress-step complete" href="practice.html">Practice</a>
+          <a class="progress-step active" href="feedback.html" aria-current="page">Feedback</a>
+        </nav>
+      </header>
+
+      <section class="screen" aria-labelledby="screen-title">
+        <p class="screen-count">Page 4 of 4</p>
+        <h1 id="screen-title">Session feedback</h1>
+        <p class="page-description">Review what went well and choose a focus for your next session.</p>
+
+        <div id="feedback-content" class="feedback-grid">
+          <article class="card">
+            <h2>Clarity</h2>
+            <p>Complete a practice session to receive personalized feedback.</p>
+          </article>
+          <article class="card">
+            <h2>Next step</h2>
+            <p>Practice structuring your answer around a specific result.</p>
+          </article>
+        </div>
+
+        <div class="controls">
+          <a class="button button-secondary" href="practice.html">Try again</a>
+          <a class="button button-primary" href="dashboard.html">Dashboard</a>
+        </div>
+      </section>
+    </main>
+    <script src="../scripts/feedback.js"></script>
+  </body>
+</html>

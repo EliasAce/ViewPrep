@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ViewPrep — Dashboard</title>
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="page-header">
+        <p class="eyebrow">ViewPrep</p>
+        <nav class="progress" aria-label="App pages">
+          <a class="progress-step complete" href="../index.html">Sign in</a>
+          <a class="progress-step active" href="dashboard.html" aria-current="page">Dashboard</a>
+          <a class="progress-step" href="practice.html">Practice</a>
+          <a class="progress-step" href="feedback.html">Feedback</a>
+        </nav>
+      </header>
+
+      <section class="screen" aria-labelledby="screen-title">
+        <p class="screen-count">Page 2 of 4</p>
+        <h1 id="screen-title">Dashboard</h1>
+        <p class="page-description">Choose a practice area and continue improving.</p>
+
+        <div class="dashboard-grid">
+          <article class="card">
+            <h2>Behavioral</h2>
+            <p>Practice common leadership and teamwork questions.</p>
+            <a class="button button-primary" href="practice.html">Start practice</a>
+          </article>
+          <article class="card">
+            <h2>Recent feedback</h2>
+            <p id="recent-feedback">No completed sessions yet.</p>
+            <a class="button button-secondary" href="feedback.html">View feedback</a>
+          </article>
+        </div>
+      </section>
+    </main>
+    <script src="../scripts/dashboard.js"></script>
+  </body>
+</html>
