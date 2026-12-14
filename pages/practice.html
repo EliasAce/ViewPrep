@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -13,7 +14,7 @@
         <nav class="progress" aria-label="App pages">
           <a class="progress-step complete" href="../index.html">Sign in</a>
           <a class="progress-step complete" href="dashboard.html">Dashboard</a>
-          <a class="progress-step active" href="practice.html" aria-current="page">Practice</a>
+          <a class="progress-step active" href="practice.html">Practice</a>
           <a class="progress-step" href="feedback.html">Feedback</a>
         </nav>
       </header>
@@ -21,21 +22,58 @@
       <section class="screen" aria-labelledby="screen-title">
         <p class="screen-count">Page 3 of 4</p>
         <h1 id="screen-title">Practice session</h1>
-        <p class="page-description">Answer the question below clearly and use the STAR structure.</p>
+        <p class="page-description">
+          Practice computer science interview questions.
+        </p>
+
+        <div style="display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 20px;">
+          <div>
+            <label for="category">Category</label>
+            <select id="category">
+              <option value="behavioral">Behavioral</option>
+              <option value="technical">Technical</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="difficulty">Difficulty</label>
+            <select id="difficulty">
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </div>
+        </div>
 
         <article class="question-card">
-          <p class="question-label">Behavioral question</p>
-          <h2>Tell me about a time you overcame a difficult challenge.</h2>
+          <p class="question-label" id="question-label">
+            Behavioral question
+          </p>
+          <h2 id="question-text">Loading question...</h2>
         </article>
 
-        <textarea id="answer" aria-label="Practice answer" placeholder="Write or rehearse your answer here..."></textarea>
+        <p id="question-status" role="status"></p>
+
+        <button class="button button-secondary"
+                id="next-question" type="button">
+          Next question
+        </button>
+
+        <textarea id="answer"
+          aria-label="Practice answer"
+          placeholder="Write or rehearse your answer here..."></textarea>
 
         <div class="controls">
           <a class="button button-secondary" href="dashboard.html">Back</a>
-          <button class="button button-primary" id="finish-session" type="button">Finish session</button>
+          <button class="button button-primary"
+                  id="finish-session" type="button">
+            Finish session
+          </button>
         </div>
       </section>
     </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
     <script src="../scripts/practice.js"></script>
   </body>
 </html>
