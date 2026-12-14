@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ViewPrep — Create account</title>
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body>
+    <main class="app app-narrow">
+      <header class="page-header">
+        <p class="eyebrow">ViewPrep</p>
+        <nav class="progress" aria-label="Account pages">
+          <a class="progress-step" href="../index.html">Sign in</a>
+          <a class="progress-step active" href="signup.html" aria-current="page">Create account</a>
+        </nav>
+      </header>
+
+      <section class="screen" aria-labelledby="screen-title">
+        <p class="screen-count">Create your account</p>
+        <h1 id="screen-title">Get started</h1>
+        <p class="page-description">Create an account to begin preparing for interviews.</p>
+
+        <form id="sign-up-form" class="form" novalidate>
+          <label for="signup-email">Email</label>
+          <input id="signup-email" name="email" type="email" autocomplete="email" required />
+
+          <label for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="8" required />
+          <p class="field-hint">Use at least 8 characters. The team should confirm the final password rule with the Auth settings.</p>
+
+          <label for="confirm-password">Confirm password</label>
+          <input id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" required />
+
+          <button class="button button-primary" type="submit">Create account</button>
+          <p id="signup-status" class="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <p class="page-description signup-prompt">
+          Already have an account? <a href="../index.html">Sign in</a>
+        </p>
+      </section>
+    </main>
+    <script src="../scripts/signup.js"></script>
+  </body>
+</html>

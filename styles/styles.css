@@ -39,6 +39,14 @@ h1 { margin: 12px 0; font-size: clamp(30px, 5vw, 42px); letter-spacing: -.04em; 
 h2 { margin-top: 0; }
 .page-description, #screen-description { max-width: 480px; color: #667085; line-height: 1.6; }
 
+.field-hint { margin: -4px 0 2px; color: #667085; font-size: 13px; line-height: 1.45;}
+
+.form-status {min-height: 1.5em; margin: 0; color: #344054; font-size: 14px; line-height: 1.5;}
+
+.signup-prompt { margin-top: 24px; }
+
+a { color: #3d50c2; }
+
 .form { display: grid; gap: 12px; margin-top: 28px; }
 .form label { font-size: 14px; font-weight: 700; }
 .form input, textarea {
