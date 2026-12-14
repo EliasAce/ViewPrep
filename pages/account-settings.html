@@ -18,6 +18,27 @@
           View and manage your account information.
         </p>
 
+
+        
+        <section>
+            <h2>Change Username</h2>
+
+            <form id="change-username-form" class="form">
+                <label for="current-username">Current Username</label>
+                <input type="text" id="current-username" readonly />
+
+                <label for="new-username">New Username</label>
+                <input type="text" id="new-username" required />
+
+                <p id="username-error" class="error-message" role="alert" hidden></p>
+                <p id="username-success" role="status" hidden></p>
+
+                <button class="button button-primary" type="submit">
+                    Change Username
+                </button>
+            </form>
+        </section>
+
         <form id="change-password-form" class="form">
           <label for="email">Email</label>
           <input id="email" type="email" readonly />
