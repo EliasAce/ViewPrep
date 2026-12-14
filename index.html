@@ -30,10 +30,14 @@
           <label for="password">Password</label>
           <input id="password" name="password" type="password" autocomplete="current-password" required />
 
+          <p id="login-error" class="error-message" role="alert" hidden></p>
+          
           <button class="button button-primary" type="submit">Sign in</button>
         </form>
       </section>
     </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="scripts/supabase-client.js"></script>
     <script src="scripts/app.js"></script>
   </body>
 </html>

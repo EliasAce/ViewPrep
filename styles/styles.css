@@ -76,3 +76,10 @@ textarea { min-height: 180px; margin: 24px 0 20px; padding: 14px; resize: vertic
   .progress-step { padding: 7px 9px; }
   .dashboard-grid, .feedback-grid { grid-template-columns: 1fr; }
 }
+
+.error-message {
+    color: #dc2626;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}

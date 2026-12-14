@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="../styles/styles.css" />
   </head>
   <body>
-    <main class="app">
+    <main class="app" hidden>
       <header class="page-header">
         <p class="eyebrow">ViewPrep</p>
         <nav class="progress" aria-label="App pages">
@@ -35,8 +35,16 @@
             <a class="button button-secondary" href="feedback.html">View feedback</a>
           </article>
         </div>
+
+         <button id="sign-out-button" class="button button-secondary" type="button">
+          Sign out
+        </button>
+
       </section>
     </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../scripts/supabase-client.js"></script>
+    <script src="../scripts/auth-guard.js"></script>
     <script src="../scripts/dashboard.js"></script>
   </body>
 </html>
