@@ -83,3 +83,32 @@ textarea { min-height: 180px; margin: 24px 0 20px; padding: 14px; resize: vertic
     font-weight: 600;
     margin: 0;
 }
+
+.forgot-password {
+  color: #5267d8;
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+#recovery-success {
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#reset-success {
+  color: #16a34a;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
