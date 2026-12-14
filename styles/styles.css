@@ -112,3 +112,10 @@ textarea { min-height: 180px; margin: 24px 0 20px; padding: 14px; resize: vertic
   font-weight: 600;
   margin: 0;
 }
+
+#settings-success {
+    color: #16a34a;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}

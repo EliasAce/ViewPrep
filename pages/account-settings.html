@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ViewPrep - Account Settings</title>
+    <link rel="stylesheet" href="../styles/styles.css" />
+  </head>
+  <body>
+    <main class="app app-narrow" hidden>
+      <header class="page-header">
+        <p class="eyebrow">ViewPrep</p>
+      </header>
+
+      <section class="screen" aria-labelledby="screen-title">
+        <h1 id="screen-title">Account settings</h1>
+        <p class="page-description">
+          View and manage your account information.
+        </p>
+
+        <form id="change-password-form" class="form">
+          <label for="email">Email</label>
+          <input id="email" type="email" readonly />
+
+          <h2>Change password</h2>
+
+          <label for="current-password">Current password</label>
+          <input id="current-password" type="password"
+            autocomplete="current-password" required />
+
+          <label for="new-password">New password</label>
+          <input id="new-password" type="password"
+            autocomplete="new-password" required />
+
+          <label for="confirm-password">Confirm new password</label>
+          <input id="confirm-password" type="password"
+            autocomplete="new-password" required />
+
+          <p id="settings-error" class="error-message" role="alert" hidden></p>
+          <p id="settings-success" role="status" hidden></p>
+
+          <button class="button button-primary" type="submit">
+            Change password
+          </button>
+
+          <a href="dashboard.html" class="forgot-password">
+            Back to dashboard
+          </a>
+        </form>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../scripts/supabase-client.js"></script>
+    <script src="../scripts/auth-guard.js"></script>
+    <script src="../scripts/account-settings.js"></script>
+  </body>
+</html>
