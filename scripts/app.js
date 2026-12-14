@@ -16,10 +16,16 @@ signInForm.addEventListener("submit", async (event) => {
     });
 
     if (error) {
+      if (error.code === "email_not_confirmed") {
+        loginError.textContent =
+            "Please verify your email address before signing in.";
+    } else {
         loginError.textContent = error.message;
-        loginError.hidden = false;
-        return;
     }
+
+    loginError.hidden = false;
+    return;
+}
 
     window.location.href = "pages/dashboard.html";
 });
